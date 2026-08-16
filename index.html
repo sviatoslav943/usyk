@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        :root {
+            --usykb-color: skyblue;
+            --h1-color: darkblue;
+            --h11-color: silver;
+            --p-color: brown;
+            --bio-color: bisque;
+            --award-color: gold;
+            --list-color: darkgray;
+            --last-fight-bg: rgb(224, 138, 111);
+            --header-color: #111;
+            --menu-color: white;
+            --elemment-color: #fff;
+            --salmon-color: salmon;
+            --lightgreen-color: lightgreen;
+            --mediumseagreen-color: mediumseagreen;
+            --li-color: aliceblue;
+            --footer-color: lightslategrey;
+            --body-color: darkslategrey;
+            --belts-color: indigo;
+        }
+
+        .biografia {
+            padding: 15px;
+        }
+
+        #about {
+            background-color: var(--usykb-color);
+            border-radius: 3%;
+        }
+
+        .h1 {
+            color: var(--h1-color);
+            background-color: var(--h11-color);
+            padding: 10px;
+            margin: 10px;
+            width: 470px;
+            text-transform: uppercase;
+            text-indent: 100px;
+            text-shadow: 6px 5px 3px lemonchiffon,
+                5px 4px 7px limegreen;
+        }
+
+        .bio {
+            color: var(--p-color);
+            background-color: var(--bio-color);
+            padding: 10px;
+            width: 600px;
+        }
+
+        .photo {
+            border-radius: 40%;
+        }
+
+        .hero-title {
+            color: var(--p-color);
+        }
+
+        .award {
+            font-style: italic;
+            font-weight: bold;
+            font-size: 20px;
+            color: var(--award-color);
+        }
+
+        .hero-list {
+            background-color: var(--list-color);
+            padding-top: 10px;
+            padding-bottom: 10px;
+            width: 550px;
+        }
+
+        .hero-element {
+            color: var(--h1-color);
+            font-weight: 600;
+        }
+
+        .photo-fight {
+            width: 375px;
+            height: auto;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .last-fight {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: var(--last-fight-bg);
+            width: 100%;
+            padding: 20px;
+            border-radius: 4%;
+            box-sizing: border-box;
+        }
+
+        .fight {
+            padding: 30px;
+            font-size: 24px;
+        }
+
+        .p-fight {
+            font-style: italic;
+            font-weight: bold;
+            color: var(--p-color);
+            background-color: rgb(226, 178, 88);
+            padding: 15px;
+            margin-bottom: 15px;
+            width: 100%;
+            box-sizing: border-box;
+
+        }
+
+        .cruiserweight-title {
+            width: 100%;
+        }
+
+        .belts-cruiserweight {
+            padding: 10px;
+        }
+
+        header {
+            background-color: var(--header-color);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1000px;
+            margin: 5px auto;
+            padding: 15px 20px;
+        }
+
+        .logo {
+            color: var(--menu-color);
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: var(--award-color);
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .menu-element {
+            text-decoration: none;
+            color: var(--elemment-color);
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 14px;
+            transition: color 0.3s;
+        }
+
+        .menu-element:hover {
+            color: var(--award-color);
+        }
+
+        #last-ffigh {
+            background-color: var(--salmon-color);
+            padding: 30px;
+            border-radius: 3%;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .last-key {
+            background-color: var(--last-fight-bg);
+            width: 100%;
+            padding: 20px;
+            border-radius: 3%;
+            box-sizing: border-box;
+        }
+
+        .fight-card {
+            width: 100%;
+            background-color: rgba(252, 192, 174, 0.733);
+            padding: 15px;
+            border-radius: 15px;
+            box-sizing: border-box;
+        }
+
+        #belts {
+            background-color: var(--lightgreen-color);
+            padding: 20px;
+            font-weight: 1000;
+            border-radius: 3%;
+            flex-direction: column;
+            gap: 20px;
+            display: flex;
+        }
+
+        .belt-card {
+            width: 100%;
+            background-color: rgba(203, 221, 221, 0.733);
+            padding: 15px;
+            border-radius: 15px;
+            box-sizing: border-box;
+        }
+
+        .belts-h2 {
+            background-color: var(--mediumseagreen-color);
+            width: 450px;
+            padding: 10px;
+            color: var(--elemment-color);
+            box-sizing: border-box;
+            text-shadow: 6px 5px 3px rgb(71, 92, 97),
+                5px 4px 7px rgb(74, 75, 57);
+        }
+
+        .ul-belts {
+            background-color: var(--list-color);
+            width: 900px;
+            padding-bottom: 20px;
+            padding-top: 20px;
+            box-sizing: border-box;
+        }
+
+        .li-belts {
+            padding: 10px;
+            font-weight: bold;
+            color: var(--li-color);
+        }
+
+        footer {
+            background-color: var(--footer-color);
+            display: flex;
+        }
+
+        footer {
+            background-color: var(--footer-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 40px;
+            margin-top: 40px;
+        }
+
+        .footer-text {
+            color: var(--menu-color);
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .footer-element {
+            color: var(--menu-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .footer-element:hover {
+            color: var(--award-color);
+        }
+
+        section {
+            width: 900px;
+            margin: 30px auto;
+            box-sizing: border-box;
+        }
+
+        .cruiserweight-title,
+        .ul-belts,
+        .last-key {
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--body-color);
+        }
+
+        .s-belts {
+            color: var(--belts-color);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav class="nav-container">
+            <div class="logo">USYK <span>CHAMP</span></div>
+            <ul class="nav-menu">
+                <li class="menu-item"><a class="menu-element" href="#about">about</a></li>
+                <li class="menu-item"><a class="menu-element" href="#belts">belts</a></li>
+                <li class="menu-item"><a class="menu-element" href="#last-ffigh">last fight</a></li>
+
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="about">
+            <div class="biografia">
+                <h1 class="h1">Oleksandr Oleksandrovych Usyk</h1>
+                <img src="images/usyk.jpg" alt="Goat" class="photo" width="300" height="200">
+
+                <p class="bio"><strong>Oleksandr Oleksandrovych Usyk</strong> (born <strong>January 17, 1987</strong>)
+                    is a
+                    Ukrainian
+                    professional boxer and one of the
+                    greatest fighters of his generation. Born in <strong>Simferopol, Crimea, Ukraine,</strong> he
+                    initially
+                    played football
+                    before taking up boxing at the age of 15. He later studied at the Lviv State University of Physical
+                    Culture.</p>
+
+                <h3 class="hero-title">As an amateur, Usyk won:</h3>
+                <ul class="hero-list">
+                    <li class="hero-element">Gold at the <span class="award">2008 European Championships</span></li>
+                    <li class="hero-element">Gold at the <span class="award">2011 World Championships</span></li>
+                    <li class="hero-element">Gold at the <span class="award">2012 London Olympic Games in the
+                            heavyweight division</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="belts">
+            <div class="belt-card">
+                <article class="cruiserweight-title">
+                    <div class="belts-cruiserweight">
+                        <h2 class="belts-h2">Cruiserweight Title Timeline (200 lbs)</h2>
+
+                        <p>Usyk completely cleared out the 200-pound division by conquering opponents on their own home
+                            turf
+                            during the World Boxing Super Series (WBSS) tournament.</p>
+
+                        <ul class="ul-belts">
+                            <li class="li-belts"><strong class="s-belts">WBO:</strong> Won on September 17, 2016, by
+                                outpointing Krzysztof
+                                Głowacki via
+                                unanimous
+                                decision in Gdańsk, Poland.</li>
+                            <li class="li-belts"><strong class="s-belts">WBC:</strong> Won on January 27, 2018, via a
+                                major
+                                unification
+                                majority decision
+                                against
+                                Mairis Briedis
+                                in Riga, Latvia.</li>
+                            <li class="li-belts"><strong class="s-belts">WBA (Super) & IBF:</strong> Captured both
+                                simultaneously alongside
+                                The Ring magazine
+                                title on July 21, 2018. He dominated unified champion Murat Gassiev via a masterclass
+                                unanimous
+                                decision in Moscow, Russia, to become the first undisputed cruiserweight champion of the
+                                four-belt era.</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+
+            <div class="belt-card">
+                <article class="cruiserweight-title">
+                    <div class="belts-cruiserweight">
+                        <h2 class="belts-h2">Heavyweight Title Timeline (Unlimited)</h2>
+
+                        <p>Usyk moved up to heavyweight in 2019 and shattered expectations by unseating massive
+                            champions.
+                        </p>
+
+                        <ul class="ul-belts">
+                            <li class="li-belts"><strong class="s-belts">WBA (Super), IBF, & WBO:</strong> Won on
+                                September
+                                25, 2021, by
+                                completely outboxing
+                                Anthony Joshua over
+                                12 rounds in London. He defended these successfully in an August 2022 rematch, adding
+                                The
+                                Ring
+                                heavyweight title to his collection.</li>
+                            <li class="li-belts"><strong class="s-belts">WBC:</strong> Won on May 18, 2024, by defeating
+                                Tyson Fury via
+                                split decision in
+                                Riyadh,
+                                Saudi Arabia,
+                                scoring a dramatic 9th-round knockdown to complete his first undisputed heavyweight
+                                collection.
+                            </li>
+                            <li class="li-belts"><strong class="s-belts">The Second Undisputed Heavyweight Run:</strong>
+                                After briefly
+                                giving up the IBF
+                                strap
+                                due to boxing
+                                politics/mandatory rules, Usyk knocked out Daniel Dubois in July 2025 to reclaim the IBF
+                                title
+                                and solidify himself as a two-time undisputed heavyweight champion.</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section id="last-ffigh">
+            <div class="fight-card">
+                <h2 style="background-color: var(--award-color); width: 300px; padding: 15px;">Info about last fight:
+                </h2>
+                <article class="last-fight">
+                    <ul>
+                        <li class="fight"><strong>Opponent:</strong> Rico Verhoeven</li>
+                        <li class="fight"><strong>Date:</strong> May 23, 2026</li>
+                        <li class="fight"><strong>Location:</strong> Pyramids of Giza, Egypt</li>
+                        <li class="fight"><strong>Result:</strong> Win by TKO at 2:59 of round 11</li>
+                    </ul>
+                    <img src="images/usykvs.webp" class="photo-fight" alt="fight">
+
+                </article>
+            </div>
+
+            <div class="fight-card">
+                <h3 style="background-color: var(--award-color); width: 200px; padding: 15px;">Key Highlights</h3>
+
+                <article class="last-key">
+
+                    <p class="p-fight">Usyk faced a major test and looked vulnerable early on against the heavy-hitting
+                        Dutch
+                        kickboxer, who
+                        pushed the pace into the later rounds.</p>
+
+                    <p class="p-fight">The referee stepped in to stop the bout with just one second remaining in the
+                        11th
+                        round,
+                        securing
+                        the win for Usyk.</p>
+
+                    <p class="p-fight">Following this match and subsequent relinquishment of his formal belts, Usyk has
+                        targeted a
+                        final
+                        "last dance" career-closing fight against Deontay Wilder.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p class="footer-text">&copy; 2026 Oleksandr Usyk Fan Page</p>
+
+        <div class="footer-links">
+            <a href="#about" class="footer-element">About</a>
+            <a href="#belts" class="footer-element">Belts</a>
+            <a href="#last-ffigh" class="footer-element">Last Fight</a>
+        </div>
+        <div style="background-color: var(--elemment-color); width: 115px; border-radius: 10%; padding: 20px;">
+            <a href="https://www.instagram.com/usykaa/?hl=uk" target="_blank"><img src="images/insta.png" alt="insta"
+                    width="50px"></a>
+            <a href="https://www.youtube.com/c/USYK17" target="_blank"><img src="images/youtubee.png" alt="youtubee"
+                    width="50px"></a>
+        </div>
+    </footer>
+
+</body>
+
+</html>
